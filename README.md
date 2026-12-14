@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Eraj Zafar — DevOps, Cloud Engineering and AI/LLM/RAG" width="100%"/>
+<img src="./profile-banner.svg" alt="Eraj Zafar — DevOps, Cloud Engineering and AI/LLM/RAG" width="100%"/>
 
 # Hi, I'm Eraj Zafar
 
@@ -26,7 +26,7 @@ I build cloud-native software systems and practical AI applications, with a focu
 
 [**Cloud-AI-Serverless-AWS-Enterprise-LLM-RAG-MLOps-Platform-on-AWS**](https://github.com/erajzafar037-source/Cloud-AI-Serverless-AWS-Enterprise-LLM-RAG-MLOps-Platform-on-AWS)
 
-<img src="./assets/aws-rag-banner.svg" alt="AWS RAG and MLOps project banner" width="100%"/>
+<img src="./aws-rag-banner.svg" alt="AWS RAG and MLOps project banner" width="100%"/>
 
 A cohesive reference platform for enterprise document Q&A on AWS, combining Amazon Bedrock Knowledge Bases, API Gateway, Lambda, S3 event-driven ingestion, Redis caching in the local service, Terraform, evaluation scripts and CI. The repository documents prerequisites and deployment boundaries; it does not claim a public deployment or measured production SLO.
 
@@ -36,7 +36,7 @@ A cohesive reference platform for enterprise document Q&A on AWS, combining Amaz
 
 [**Multi-Env-K8s-Platform-with-GitOps**](https://github.com/erajzafar037-source/Multi-Env-K8s-Platform-with-GitOps)
 
-<img src="./assets/kubernetes-gitops-banner.svg" alt="Kubernetes GitOps project banner" width="100%"/>
+<img src="./kubernetes-gitops-banner.svg" alt="Kubernetes GitOps project banner" width="100%"/>
 
 A production-style EKS platform organized around separate dev, staging and production environments, Terraform provisioning, Argo CD reconciliation, Kustomize overlays and PR-based promotion. Includes documented RBAC, network-policy and workload-hardening controls.
 
@@ -46,7 +46,7 @@ A production-style EKS platform organized around separate dev, staging and produ
 
 [**Enterprise-AI-RAG-System-Industrial-Project**](https://github.com/erajzafar037-source/Enterprise-AI-RAG-System-Industrial-Project)
 
-<img src="./assets/enterprise-rag-banner.svg" alt="Enterprise RAG project banner" width="100%"/>
+<img src="./enterprise-rag-banner.svg" alt="Enterprise RAG project banner" width="100%"/>
 
 A runnable reference application for PDF-based question answering with FastAPI, page-aware ingestion, Sentence Transformers embeddings, FAISS retrieval, optional OpenAI streaming, Redis caching, Prometheus metrics, evaluation smoke checks, Docker Compose and Kubernetes manifests.
 
