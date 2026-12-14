@@ -2,7 +2,7 @@
 
 <img src="./profile-banner.svg" alt="Eraj Zafar — DevOps, Cloud Engineering and AI/LLM/RAG" width="100%"/>
 
-# Hi, I'm Eraj Zafar
+# Hi 🤖, I'm Eraj Zafar
 
 **AI/ML | Cloud & Platform Engineering | LLM & RAG | Generative AI | DevOps Engineer**
 
