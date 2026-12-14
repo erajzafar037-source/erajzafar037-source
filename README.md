@@ -26,7 +26,7 @@ I build cloud-native software systems and practical AI applications, with a focu
 
 [**Cloud-AI-Serverless-AWS-Enterprise-LLM-RAG-MLOps-Platform-on-AWS**](https://github.com/erajzafar037-source/Cloud-AI-Serverless-AWS-Enterprise-LLM-RAG-MLOps-Platform-on-AWS)
 
-<img src="./aws-rag-banner.svg" alt="AWS RAG and MLOps project banner" width="100%"/>
+[![AWS RAG and MLOps project banner](https://raw.githubusercontent.com/erajzafar037-source/erajzafar037-source/main/aws-rag-banner.svg)](https://github.com/erajzafar037-source/erajzafar037-source/blob/main/aws-rag-banner.svg)
 
 A cohesive reference platform for enterprise document Q&A on AWS, combining Amazon Bedrock Knowledge Bases, API Gateway, Lambda, S3 event-driven ingestion, Redis caching in the local service, Terraform, evaluation scripts and CI. The repository documents prerequisites and deployment boundaries; it does not claim a public deployment or measured production SLO.
 
