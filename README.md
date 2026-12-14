@@ -1,10 +1,10 @@
-Experienced in designing, deploying, and scaling production-grade AI systems with a focus on high availability, fault tolerance, and operational efficiency.
+ Designing, deploying & scaling production-grade AI systems with a focus on high availability, fault tolerance, & operational efficiency.
 <!--
 GitHub profile README
 Create a public repository named exactly: erajzafar037-source
 Then place this file at the repository root as README.md.
 --><div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:123A70,100:3B82F6&text=ERAJ%20ZAFAR&fontColor=FFFFFF&fontSize=46&fontAlignY=39&desc=AI%2FML%20ENGINEERING%20%7C%20GENAI%20%7C%20LLM%2FRAG%20%7C%20MLOps&descAlignY=68&descSize=17" alt="Eraj Zafar — AI/ML Engineering, GenAI, LLM/RAG and MLOps" />  <h3>Building practical AI systems — from retrieval and model evaluation to cloud-native delivery.</h3>  <a href="https://www.linkedin.com/in/eraj-zafar-945a4248/">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:123A70,100:3B82F6&text=ERAJ%20ZAFAR&fontColor=FFFFFF&fontSize=46&fontAlignY=39&desc=AI%2FML%20ENGINEERING%20%7C%20GENAI%20%7C%20LLM%2FRAG%20%7C%20MLOps&descAlignY=68&descSize=17" alt="Eraj Zafar — AI/ML Engineering, GenAI, LLM/RAG and MLOps" />  <h3> 🚀 Building practical AI systems — from retrieval and model evaluation to cloud-native delivery.</h3>  <a href="https://www.linkedin.com/in/eraj-zafar-945a4248/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:erajzafar037@gmail.com">
@@ -58,7 +58,7 @@ I'm happy to connect about applied AI, LLM/RAG engineering, Python backend syste
 <div align="center">
   <sub>Focused on useful engineering, transparent project claims, and continuous improvement.</sub>
 </div> 
- 🚀 Featured Projects
+ 🔮 Featured Projects:
 
 ### ☁️ Cloud AI Serverless AWS: Enterprise LLM/RAG + MLOps Platform
 
@@ -111,7 +111,16 @@ I'm happy to connect about applied AI, LLM/RAG engineering, Python backend syste
 
 <a href="https://github.com/erajzafar037-source/[REPLACE-repo-name]">📂 View Repository →</a>
 
----
+                                                      📊 GitHub Performance
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=erajzafar037-source&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erajzafar037-source&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
+</p>
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=erajzafar037-source&theme=tokyonight&hide_border=true" alt="Contribution streak">
+</p>
 
 ## 🔭 What I'm Building Next
 
@@ -132,7 +141,7 @@ University of Hertfordshire, United Kingdom
 ## 📫 Let's Connect
 
 I'm happy to connect about applied AI, LLM/RAG engineering, Python backend systems, MLOps, and cloud-native software.
-
+           </p>      🌍 Open to remote work worldwide · contract · relocation EU/UK
 <p align="center">
   <a href="https://www.linkedin.com/in/eraj-zafar-945a4248"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:erajzafar037@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
