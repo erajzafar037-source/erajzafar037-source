@@ -4,7 +4,7 @@
 
 # Hi, I'm Eraj Zafar
 
-**DevOps Engineer | Cloud & Platform Engineering | AI/ML | Generative AI | LLM & RAG**
+**AI/ML | Cloud & Platform Engineering | LLM & RAG | Generative AI | DevOps Engineer**
 
 I build cloud-native software systems and practical AI applications, with a focus on Python services, infrastructure automation, Kubernetes, and retrieval-augmented generation.
 
